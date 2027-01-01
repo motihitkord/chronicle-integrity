@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chronicle-integrity"
+version = "0.1.0"
+description = "Local integrity checks for paired snapshots and append-only event histories"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+chronicle-integrity = "chronicle_integrity.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chronicle_integrity*"]

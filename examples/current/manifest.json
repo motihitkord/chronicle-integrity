@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "archive_id": "lantern-log",
+  "checkpoint_id": "evening",
+  "through_seq": 4,
+  "files": {
+    "public_log": {
+      "path": "public/events.jsonl",
+      "sha256": "bd5cb89a2f1429d846573b15fdda9a6ee2bc759468ccd610ed2315e22da6de71"
+    },
+    "private_log": {
+      "path": "private/events.jsonl",
+      "sha256": "7b21b9d65c7dc7f81a956802b4365cce289451aba6e56c48e9938d7d987fcee5"
+    },
+    "public_snapshot": {
+      "path": "public/snapshot.json",
+      "sha256": "9144af53899ad6df91d13b4435f71a71b83415b292248f51868e8c34ddaca3c9"
+    },
+    "private_snapshot": {
+      "path": "private/snapshot.json",
+      "sha256": "0a14792d1f2070810c1c113a93c2f31d3a56bc67fa255e9b4b682d219040a538"
+    }
+  }
+}

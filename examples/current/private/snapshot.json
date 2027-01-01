@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "archive_id": "lantern-log",
+  "checkpoint_id": "evening",
+  "through_seq": 4,
+  "visibility": "private",
+  "state": {
+    "lights_lit": 1
+  }
+}

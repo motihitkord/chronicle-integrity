@@ -1,0 +1,2 @@
+# The manifest hashes the exact bytes of each example. Never rewrite line endings.
+examples/** -text
